@@ -1,0 +1,16 @@
+[server]
+# Without this address, Streamlit listens on the whole network.
+address = "127.0.0.1"
+port = 8501
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hides the Deploy button and the menu for developers.
+toolbarMode = "minimal"
+
+[logger]
+# Also turns off Streamlit's pop-up about coding agents, which covers the total box.
+hideWelcomeMessage = true
