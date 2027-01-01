@@ -1,0 +1,19 @@
+[project]
+name = "bill-splitter"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.170.9",
+    "httpx2>=2.18.4",
+    "streamlit>=1.69.0",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
